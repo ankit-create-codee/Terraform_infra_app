@@ -1,0 +1,42 @@
+# Local .terraform directories
+**/.terraform/*
+**/.terraform/providers/**/*
+
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files with secrets
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Backup files
+*.backup
+*.tfstate.backup
+
+# Lock file
+.terraform.lock.hcl
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore any plan output
+*.plan
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+anki.pub
+anki
